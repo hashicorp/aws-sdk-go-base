@@ -19,6 +19,7 @@ linters:
     - errcheck
     - errname
     - goconst
+    - gosec
     - govet
     - ineffassign
     - misspell
@@ -56,6 +57,8 @@ linters:
           - staticcheck
         text: 'SA1019: .+ is deprecated: aws-sdk-go is deprecated'
   settings:
+    copyloopvar:
+      check-alias: true
     errcheck:
       exclude-functions:
         - os.Remove
@@ -66,10 +69,20 @@ linters:
         - fmt.Fprintf
         - fmt.Fprint
         - fmt.Fprintln
-    copyloopvar:
-      check-alias: true
     goconst:
       ignore-tests: true
+    gosec:
+      includes:
+        - G401 # Detect the usage of MD5 or SHA1
+        - G402 # Look for bad TLS connection settings
+        - G403 # Ensure minimum RSA key length of 2048 bits
+        - G501 # Import blocklist: crypto/md5
+        - G502 # Import blocklist: crypto/des
+        - G503 # Import blocklist: crypto/rc4
+        - G504 # Import blocklist: net/http/cgi
+        - G505 # Import blocklist: crypto/sha1
+        - G506 # Import blocklist: golang.org/x/crypto/md4
+        - G507 # Import blocklist: golang.org/x/crypto/ripemd160
     mnd:
       ignored-functions:
         - strings.SplitN
