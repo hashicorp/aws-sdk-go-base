@@ -4,7 +4,7 @@
 package servicemocks
 
 import (
-	"crypto/sha1"
+	"crypto/sha1" //nolint:gosec // ID, not cryptography
 	"encoding/hex"
 	"fmt"
 	"net/http"
@@ -177,7 +177,7 @@ func SsoTestSetup(t *testing.T, ssoKey string) (err error) {
 		return err
 	}
 
-	hash := sha1.New()
+	hash := sha1.New() //nolint:gosec // ID, not cryptography
 	if _, err := hash.Write([]byte(ssoKey)); err != nil {
 		t.Fatalf("computing hash: %s", err)
 	}
