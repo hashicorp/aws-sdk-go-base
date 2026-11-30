@@ -56,6 +56,9 @@ linters:
       - linters:
           - staticcheck
         text: 'SA1019: .+ is deprecated: aws-sdk-go is deprecated'
+      - linters:
+          - staticcheck
+        text: 'SA1019: go.opentelemetry.io/contrib/instrumentation/github.com/aws/aws-sdk-go-v2/otelaws is deprecated'
   settings:
     copyloopvar:
       check-alias: true
