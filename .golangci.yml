@@ -15,6 +15,7 @@ linters:
   default: none
   enable:
     - copyloopvar
+    - depguard
     - dogsled
     - errcheck
     - errname
@@ -62,6 +63,15 @@ linters:
   settings:
     copyloopvar:
       check-alias: true
+    depguard:
+      rules:
+        main:
+          list-mode: lax
+          files:
+            - $all
+          deny:
+            - pkg: golang.org/x/crypto/bcrypt
+              desc: bcrypt is not allowed; use pbkdf2 instead
     errcheck:
       exclude-functions:
         - os.Remove
