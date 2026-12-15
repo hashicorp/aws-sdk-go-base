@@ -1,4 +1,6 @@
-# Continuous integration handling for GitHub Actions workflows
+# Copyright IBM Corp. 2015, 2026
+# SPDX-License-Identifier: MPL-2.0
+
 name: ci-github-actions
 
 on:
