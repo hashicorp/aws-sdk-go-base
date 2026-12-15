@@ -54,6 +54,7 @@ const (
 	MeSouth1RegionID     = "me-south-1"     // Middle East (Bahrain)
 	MxCentral1RegionID   = "mx-central-1"   // Mexico (Central)
 	SaEast1RegionID      = "sa-east-1"      // South America (Sao Paulo)
+	SaWest1RegionID      = "sa-west-1"      // South America (Chile)
 	UsEast1RegionID      = "us-east-1"      // US East (N. Virginia)
 	UsEast2RegionID      = "us-east-2"      // US East (Ohio)
 	UsWest1RegionID      = "us-west-1"      // US West (N. California)
@@ -206,6 +207,10 @@ var (
 				SaEast1RegionID: {
 					id:          SaEast1RegionID,
 					description: "South America (Sao Paulo)",
+				},
+				SaWest1RegionID: {
+					id:          SaWest1RegionID,
+					description: "South America (Chile)",
 				},
 				UsEast1RegionID: {
 					id:          UsEast1RegionID,
@@ -584,12 +589,6 @@ var (
 				},
 				"eventsv2": {
 					id: "eventsv2",
-				},
-				"finspace": {
-					id: "finspace",
-				},
-				"finspace-api": {
-					id: "finspace-api",
 				},
 				"firehose": {
 					id: "firehose",
@@ -1053,6 +1052,9 @@ var (
 				"sso": {
 					id: "sso",
 				},
+				"startups": {
+					id: "startups",
+				},
 				"states": {
 					id: "states",
 				},
@@ -1088,9 +1090,6 @@ var (
 				},
 				"thinclient": {
 					id: "thinclient",
-				},
-				"tnb": {
-					id: "tnb",
 				},
 				"transcribe": {
 					id: "transcribe",
@@ -1593,6 +1592,9 @@ var (
 				"ssm": {
 					id: "ssm",
 				},
+				"ssm-quicksetup": {
+					id: "ssm-quicksetup",
+				},
 				"sso": {
 					id: "sso",
 				},
@@ -1691,6 +1693,9 @@ var (
 				"application-autoscaling": {
 					id: "application-autoscaling",
 				},
+				"aps": {
+					id: "aps",
+				},
 				"arc-zonal-shift": {
 					id: "arc-zonal-shift",
 				},
@@ -1718,8 +1723,17 @@ var (
 				"cloudtrail": {
 					id: "cloudtrail",
 				},
+				"codebuild": {
+					id: "codebuild",
+				},
+				"codecommit": {
+					id: "codecommit",
+				},
 				"codedeploy": {
 					id: "codedeploy",
+				},
+				"codepipeline": {
+					id: "codepipeline",
 				},
 				"cognito-identity": {
 					id: "cognito-identity",
@@ -1792,6 +1806,9 @@ var (
 				},
 				"email": {
 					id: "email",
+				},
+				"emr-containers": {
+					id: "emr-containers",
 				},
 				"emr-serverless": {
 					id: "emr-serverless",
@@ -1883,6 +1900,9 @@ var (
 				"oidc": {
 					id: "oidc",
 				},
+				"outposts": {
+					id: "outposts",
+				},
 				"pi": {
 					id: "pi",
 				},
@@ -1909,6 +1929,9 @@ var (
 				},
 				"redshift-serverless": {
 					id: "redshift-serverless",
+				},
+				"resource-explorer-2": {
+					id: "resource-explorer-2",
 				},
 				"resource-groups": {
 					id: "resource-groups",
@@ -1988,11 +2011,20 @@ var (
 				"tagging": {
 					id: "tagging",
 				},
+				"transcribe": {
+					id: "transcribe",
+				},
+				"transcribestreaming": {
+					id: "transcribestreaming",
+				},
 				"transfer": {
 					id: "transfer",
 				},
 				"trustedadvisor": {
 					id: "trustedadvisor",
+				},
+				"verifiedpermissions": {
+					id: "verifiedpermissions",
 				},
 				"wafv2": {
 					id: "wafv2",
@@ -2180,6 +2212,12 @@ var (
 				"iam": {
 					id: "iam",
 				},
+				"identitystore": {
+					id: "identitystore",
+				},
+				"kafka": {
+					id: "kafka",
+				},
 				"kinesis": {
 					id: "kinesis",
 				},
@@ -2251,6 +2289,9 @@ var (
 				},
 				"route53": {
 					id: "route53",
+				},
+				"route53profiles": {
+					id: "route53profiles",
 				},
 				"route53resolver": {
 					id: "route53resolver",
@@ -2329,6 +2370,9 @@ var (
 				},
 				"translate": {
 					id: "translate",
+				},
+				"verifiedpermissions": {
+					id: "verifiedpermissions",
 				},
 				"wafv2": {
 					id: "wafv2",
@@ -2507,6 +2551,9 @@ var (
 				"iam": {
 					id: "iam",
 				},
+				"identitystore": {
+					id: "identitystore",
+				},
 				"kinesis": {
 					id: "kinesis",
 				},
@@ -2575,6 +2622,9 @@ var (
 				},
 				"route53": {
 					id: "route53",
+				},
+				"route53profiles": {
+					id: "route53profiles",
 				},
 				"route53resolver": {
 					id: "route53resolver",
@@ -2788,6 +2838,9 @@ var (
 				"glue": {
 					id: "glue",
 				},
+				"guardduty": {
+					id: "guardduty",
+				},
 				"health": {
 					id: "health",
 				},
@@ -2878,6 +2931,9 @@ var (
 				"secretsmanager": {
 					id: "secretsmanager",
 				},
+				"securityhub": {
+					id: "securityhub",
+				},
 				"servicecatalog": {
 					id: "servicecatalog",
 				},
@@ -2958,6 +3014,9 @@ var (
 				},
 				"api.sagemaker": {
 					id: "api.sagemaker",
+				},
+				"apigateway": {
+					id: "apigateway",
 				},
 				"appconfig": {
 					id: "appconfig",
