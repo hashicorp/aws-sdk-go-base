@@ -8,10 +8,16 @@ BREAKING CHANGES
 
 ENHANCEMENTS
 
+* Adds support for additional AWS region ([#1597](https://github.com/hashicorp/aws-sdk-go-base/pull/1597))
+* Updates supported endpoints ([#1597](https://github.com/hashicorp/aws-sdk-go-base/pull/1597))
 * Reduces memory allocation in logging. ([#1542](https://github.com/hashicorp/aws-sdk-go-base/pull/1542))
 * Reduces memory allocation in logging. ([#1555](https://github.com/hashicorp/aws-sdk-go-base/pull/1555))
 * Reduces memory allocation in logging. ([#1560](https://github.com/hashicorp/aws-sdk-go-base/pull/1560))
 * Reduces memory allocation in logging. ([#1561](https://github.com/hashicorp/aws-sdk-go-base/pull/1561))
+
+BUG FIXES
+
+* Updates dependencies.
 
 # v2.0.0-beta.76 (2026-10-15)
 
