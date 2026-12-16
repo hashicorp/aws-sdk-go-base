@@ -104,15 +104,19 @@ jobs:
   semgrep:
     runs-on: ubuntu-latest
     container:
-      image: returntocorp/semgrep
+      image: "semgrep/semgrep:1.168.0"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
-      - run: semgrep --error --quiet --config .semgrep
+      - run: semgrep --config .semgrep
         env:
           REWRITE_RULE_IDS: 0
+          SEMGREP_SEND_METRICS: "off"
+          SEMGREP_ENABLE_VERSION_CHECK: false
+          SEMGREP_TIMEOUT: 300
+          SEMGREP_ARGS: --error --quiet
 
   markdown-lint:
     runs-on: ubuntu-latest
